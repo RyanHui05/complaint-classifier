@@ -119,10 +119,10 @@ months are harder, and choosing on validation flatters it a little.
   `logs/predictions.jsonl` with the model version, time, length, product, confidence and route, but not the text,
   since complaints can contain personal details.
 - **Batch** (`serve/batch_score.py`). Scores a CSV in chunks and sends texts too short to classify to human review.
-- **Packaging.** A `Dockerfile` (CPU-only PyTorch) and a GitHub Actions workflow that runs the unit tests. Neither has
-  been run yet: Docker isn't installed on the machine this was built on, and the code isn't on GitHub yet. The
-  trained weights are too large for the repository (only the model cards are kept), so build the image after
-  running the pipeline, which creates them.
+- **Packaging.** A `Dockerfile` (CPU-only PyTorch) and a GitHub Actions workflow (`.github/workflows/ci.yml`) that
+  runs the unit tests and builds the image on every push, then checks that the service's code imports inside it.
+  Both jobs pass. The trained weights are too large for the repository (only the model cards are kept), so the CI
+  image is not started; to serve from Docker, build the image after running the pipeline, which creates them.
 
 Speed on a laptop CPU (`serve/benchmark.py`, `outputs/latency.json`). The test texts are random, with a median of
 899 characters. In-process runs use 4 threads; the HTTP check starts the real service and sends 100 single-text
