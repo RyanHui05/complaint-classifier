@@ -1,0 +1,34 @@
+{
+  "normal (May-Jul 2025)": {
+    "weeks": 14,
+    "complaints": 345157,
+    "accuracy_mean": 0.8881595150164453,
+    "accuracy_min": 0.8288664051207929,
+    "auto_share_mean": 0.812518437675665,
+    "psi_max": 0.47303022441831155,
+    "alert_mix": 14,
+    "alert_auto_share": 0,
+    "alert_accuracy": 2,
+    "alert_oov": 0,
+    "first_alert_week": "2025-04-28"
+  },
+  "stress: incomplete months (Aug-Oct 2025)": {
+    "weeks": 14,
+    "complaints": 217768,
+    "accuracy_mean": 0.8821870933102886,
+    "accuracy_min": 0.8425296044343663,
+    "auto_share_mean": 0.8204638002951488,
+    "psi_max": 0.6225774052323805,
+    "alert_mix": 14,
+    "alert_auto_share": 0,
+    "alert_accuracy": 0,
+    "alert_oov": 0,
+    "first_alert_week": "2025-07-28"
+  },
+  "reference": {
+    "auto_share": 0.7442815420988296,
+    "accuracy": 0.8828786625579166,
+    "oov_share": 0.003383523088816777,
+    "median_chars": 739.0
+  }
+}

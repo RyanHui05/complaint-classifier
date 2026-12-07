@@ -1,0 +1,58 @@
+{
+  "tfidf_logreg": {
+    "version": "20261206-202657",
+    "accuracy": 0.8390866293177676,
+    "macro_f1": 0.6770858149057647,
+    "accuracy_ci": [
+      0.8368809196327731,
+      0.8416085186800407
+    ],
+    "macro_f1_ci": [
+      0.6699921985640863,
+      0.684423133084991
+    ],
+    "ece": 0.03302808010449751,
+    "auto_share": 0.6813266686794816,
+    "auto_accuracy": 0.9372876626893597,
+    "route_threshold": 0.862,
+    "val_macro_f1": 0.7116250036342695,
+    "prior_correction": true,
+    "temperature": 0.9871270158423967,
+    "test_scoring_seconds": 18.1
+  },
+  "distilroberta": {
+    "version": "20261206-201406",
+    "accuracy": 0.8531316045489618,
+    "macro_f1": 0.7093298588553856,
+    "accuracy_ci": [
+      0.8509110783096828,
+      0.8554410301139477
+    ],
+    "macro_f1_ci": [
+      0.7024424910366143,
+      0.7160759844860267
+    ],
+    "ece": 0.02315090065703558,
+    "auto_share": 0.7495499122189048,
+    "auto_accuracy": 0.9376249440549008,
+    "route_threshold": 0.81,
+    "val_macro_f1": 0.7467409656942029,
+    "prior_correction": true,
+    "temperature": 1.1202350936003356,
+    "test_scoring_seconds": 102.3
+  },
+  "difference_accuracy_transformer_minus_tfidf": {
+    "diff": 0.014044975231194159,
+    "ci": [
+      0.012036912789202367,
+      0.01560574546837085
+    ]
+  },
+  "selected": "distilroberta",
+  "rule": "higher validation macro-F1",
+  "test_rows": 89427,
+  "test_period": [
+    "2025-03-01",
+    "2025-04-30"
+  ]
+}

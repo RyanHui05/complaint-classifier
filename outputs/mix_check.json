@@ -1,0 +1,58 @@
+{
+  "reference Jan-Feb 2025": {
+    "n": 265362,
+    "credit_reporting_share": 0.6438,
+    "share": {
+      "Credit reporting": 0.6438,
+      "Debt collection": 0.0576,
+      "Checking or savings": 0.0643,
+      "Money transfer / crypto": 0.1743,
+      "Credit card": 0.0262,
+      "Mortgage": 0.0088,
+      "Vehicle loan or lease": 0.0072,
+      "Student loan": 0.0083,
+      "Payday / personal loan": 0.0042,
+      "Prepaid card": 0.0028,
+      "Debt or credit management": 0.0025
+    }
+  },
+  "replay May-Jul 2025": {
+    "n": 345157,
+    "credit_reporting_share": 0.8046,
+    "share": {
+      "Credit reporting": 0.8046,
+      "Debt collection": 0.0803,
+      "Checking or savings": 0.0307,
+      "Money transfer / crypto": 0.0158,
+      "Credit card": 0.0305,
+      "Mortgage": 0.0106,
+      "Vehicle loan or lease": 0.0092,
+      "Student loan": 0.0078,
+      "Payday / personal loan": 0.006,
+      "Prepaid card": 0.0028,
+      "Debt or credit management": 0.0017
+    },
+    "psi_true_mix_vs_reference": 0.451
+  },
+  "replay early May (5-18 May)": {
+    "n": 48283,
+    "credit_reporting_share": 0.7917,
+    "share": {
+      "Credit reporting": 0.7917,
+      "Debt collection": 0.0897,
+      "Checking or savings": 0.0305,
+      "Money transfer / crypto": 0.016,
+      "Credit card": 0.0306,
+      "Mortgage": 0.0116,
+      "Vehicle loan or lease": 0.0087,
+      "Student loan": 0.0116,
+      "Payday / personal loan": 0.0055,
+      "Prepaid card": 0.0026,
+      "Debt or credit management": 0.0016
+    },
+    "psi_true_mix_vs_reference": 0.452
+  },
+  "reference_repeat_share_jan": 0.4079,
+  "reference_repeat_share_feb": 0.4959,
+  "replay_repeat_share": 0.5062
+}

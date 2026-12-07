@@ -1,0 +1,13 @@
+﻿tfidf_logreg {'p50_ms': 0.5, 'p95_ms': 0.9, 'batch_throughput_per_s': 4434.4}
+.venv\Scripts\python.exe : 
+At line:1 char:376
++ ... lassifier"; .venv\Scripts\python.exe serve\benchmark.py *> outputs\be ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]
+Loading weights:  55%|█████▌    | 58/105 [00:00<00:00, 575.48it/s]
+Loading weights: 100%|██████████| 105/105 [00:00<00:00, 1016.83it/s]
+distilroberta {'p50_ms': 70.1, 'p95_ms': 92.3, 'batch_throughput_per_s': 17.9}
+{'model': 'distilroberta/20261206-201406', 'p50_ms': 67.0, 'p95_ms': 94.0, 'too_short_input_status': 422}

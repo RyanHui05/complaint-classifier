@@ -1,0 +1,9 @@
+.venv/
+data/
+logs/
+__pycache__/
+*.pyc
+# trained weights are large; the model card (card.json) is small and kept
+models/**/model/
+# saved validation/test scores (28 MB); `python pipeline.py evaluate` rebuilds them
+outputs/logits/

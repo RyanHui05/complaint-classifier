@@ -1,0 +1,30 @@
+{
+  "early May (5-18 May)": {
+    "n": 48283,
+    "accuracy": 0.8295,
+    "top_error_pairs": {
+      "Credit reporting -> Debt collection": 4460,
+      "Debt collection -> Credit reporting": 1508,
+      "Credit reporting -> Credit card": 483,
+      "Credit card -> Credit reporting": 184,
+      "Checking or savings -> Money transfer / crypto": 177
+    },
+    "errors": 8234,
+    "errors_from_texts_repeated_10plus_times": 4739,
+    "distinct_texts_repeated_10plus_times_among_errors": 23
+  },
+  "June": {
+    "n": 112684,
+    "accuracy": 0.903,
+    "top_error_pairs": {
+      "Debt collection -> Credit reporting": 2999,
+      "Credit reporting -> Debt collection": 2912,
+      "Credit reporting -> Credit card": 1275,
+      "Credit card -> Credit reporting": 422,
+      "Checking or savings -> Money transfer / crypto": 402
+    },
+    "errors": 10925,
+    "errors_from_texts_repeated_10plus_times": 3238,
+    "distinct_texts_repeated_10plus_times_among_errors": 41
+  }
+}

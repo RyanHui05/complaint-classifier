@@ -1,0 +1,25 @@
+# Runs the unit tests on every push and pull request. The tests use small synthetic data and a tiny model trained
+# in the test itself, so CI needs neither the CFPB data nor a GPU.
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install --index-url https://download.pytorch.org/whl/cpu torch
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q tests
+
+  # Checks that the serving image builds. The trained weights are not in the repository (too large), so the image
+  # is built but not started here; to run it, build it where `python pipeline.py all` has created the weights.
+  docker-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t complaint-router .
+      - run: docker run --rm --entrypoint python complaint-router -c "import fastapi, sklearn, torch, transformers, serve.app; print('imports ok')"

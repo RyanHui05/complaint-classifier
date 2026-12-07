@@ -1,0 +1,21 @@
+{
+  "cpu_threads": 4,
+  "texts": 300,
+  "median_chars": 899,
+  "tfidf_logreg": {
+    "p50_ms": 0.5,
+    "p95_ms": 0.9,
+    "batch_throughput_per_s": 4434.4
+  },
+  "distilroberta": {
+    "p50_ms": 70.1,
+    "p95_ms": 92.3,
+    "batch_throughput_per_s": 17.9
+  },
+  "http_end_to_end": {
+    "model": "distilroberta/20261206-201406",
+    "p50_ms": 67.0,
+    "p95_ms": 94.0,
+    "too_short_input_status": 422
+  }
+}

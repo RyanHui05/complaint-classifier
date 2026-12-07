@@ -1,0 +1,51 @@
+{
+  "archived_rows": 2682723,
+  "found_in_current_file": 2681481,
+  "share_found": 0.999537,
+  "field_match_rate": {
+    "date_received": 1.0,
+    "product": 1.0,
+    "issue": 1.0,
+    "company": 0.998763,
+    "state": 0.999989,
+    "submitted_via": 0.999999,
+    "company_response": 0.996034
+  },
+  "company_response_changes": [
+    {
+      "company_response_archive": "In progress",
+      "company_response_current": "Closed with explanation",
+      "n": 5366
+    },
+    {
+      "company_response_archive": "In progress",
+      "company_response_current": "Closed with non-monetary relief",
+      "n": 4019
+    },
+    {
+      "company_response_archive": "Untimely response",
+      "company_response_current": "Closed with explanation",
+      "n": 1125
+    },
+    {
+      "company_response_archive": "In progress",
+      "company_response_current": "Closed with monetary relief",
+      "n": 96
+    },
+    {
+      "company_response_archive": "Untimely response",
+      "company_response_current": "Closed with monetary relief",
+      "n": 21
+    },
+    {
+      "company_response_archive": "Untimely response",
+      "company_response_current": "Closed with non-monetary relief",
+      "n": 7
+    },
+    {
+      "company_response_archive": "In progress",
+      "company_response_current": "Untimely response",
+      "n": 2
+    }
+  ]
+}
